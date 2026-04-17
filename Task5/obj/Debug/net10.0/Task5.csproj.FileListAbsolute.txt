@@ -1,0 +1,14 @@
+/Users/raghav/Documents/Internship/C-sharp/Task5/bin/Debug/net10.0/Task5
+/Users/raghav/Documents/Internship/C-sharp/Task5/bin/Debug/net10.0/Task5.deps.json
+/Users/raghav/Documents/Internship/C-sharp/Task5/bin/Debug/net10.0/Task5.runtimeconfig.json
+/Users/raghav/Documents/Internship/C-sharp/Task5/bin/Debug/net10.0/Task5.dll
+/Users/raghav/Documents/Internship/C-sharp/Task5/bin/Debug/net10.0/Task5.pdb
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.AssemblyInfoInputs.cache
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.AssemblyInfo.cs
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.csproj.CoreCompileInputs.cache
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.dll
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/refint/Task5.dll
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.pdb
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/Task5.genruntimeconfig.cache
+/Users/raghav/Documents/Internship/C-sharp/Task5/obj/Debug/net10.0/ref/Task5.dll
