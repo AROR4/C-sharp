@@ -1,0 +1,15 @@
+/Users/raghav/Documents/Internship/C-sharp/Task8/bin/Debug/net10.0/Task8
+/Users/raghav/Documents/Internship/C-sharp/Task8/bin/Debug/net10.0/Task8.deps.json
+/Users/raghav/Documents/Internship/C-sharp/Task8/bin/Debug/net10.0/Task8.runtimeconfig.json
+/Users/raghav/Documents/Internship/C-sharp/Task8/bin/Debug/net10.0/Task8.dll
+/Users/raghav/Documents/Internship/C-sharp/Task8/bin/Debug/net10.0/Task8.pdb
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.AssemblyInfoInputs.cache
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.AssemblyInfo.cs
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.csproj.CoreCompileInputs.cache
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.sourcelink.json
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.dll
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/refint/Task8.dll
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.pdb
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/Task8.genruntimeconfig.cache
+/Users/raghav/Documents/Internship/C-sharp/Task8/obj/Debug/net10.0/ref/Task8.dll
